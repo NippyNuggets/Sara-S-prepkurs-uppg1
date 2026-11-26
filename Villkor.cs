@@ -1,13 +1,15 @@
-class villkor
+class Villkor
 {
-    
 
-public static void Main(String[] args)
-{
+
+    public static void Main(String[] args)
+    {
+
+        System.Console.WriteLine("hejsan");
         
-    System.Console.WriteLine("hejsan");
+        
 
 
-}
+    }
 
 }
