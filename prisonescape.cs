@@ -84,7 +84,7 @@ class Assignment
             }
             else
             {
-                System.Console.WriteLine("Invalid choice");
+                Console.WriteLine("Invalid choice");
             }
 
             Console.WriteLine("\n Do another search Y / N?");
@@ -102,11 +102,11 @@ class Assignment
         //string gotitem2 = "Screwdriver";
         //string gotitem3 = "Uniform";
         
-        System.Console.WriteLine("\n You now got these items : ");
+        Console.WriteLine("\n You now got these items : ");
 
         if (hasKey)
         {
-            System.Console.WriteLine("Key");
+            Console.WriteLine("Key");
         }
         else if (hasKey)
         {
@@ -114,7 +114,7 @@ class Assignment
         }
         if (hasScrewdriver)
         {
-            System.Console.WriteLine("Screwdriver");
+            Console.WriteLine("Screwdriver");
         }
         else if (hasScrewdriver)
         {
@@ -122,7 +122,7 @@ class Assignment
         }
         if (hasUniform)
         {
-            System.Console.WriteLine("Uniform");
+            Console.WriteLine("Uniform");
         }
         else if (hasUniform)
         {
@@ -131,7 +131,7 @@ class Assignment
        
         
 
-        System.Console.WriteLine("-----------------------------------------");
+        Console.WriteLine("-----------------------------------------");
 
         bool celldoor = false;
         bool airvent = false;
@@ -153,41 +153,42 @@ class Assignment
 
         if (selected == 1)
         {
-            System.Console.WriteLine("Trying the cell door");
+            Console.WriteLine("Trying the cell door");
             celldoor = true;
         }
         else if (selected == 2)
         {
-            System.Console.WriteLine("Going through the air vent");
+            Console.WriteLine("Going through the air vent");
             airvent = true;
         }
         else if (selected == 3)
         {
-            System.Console.WriteLine("Jumping down the serice hatch");
+            Console.WriteLine("Jumping down the serice hatch");
             servicehatch = true;
         }
         else if (selected >= 4)
         {
-            System.Console.WriteLine("Invalid choice");
+            Console.WriteLine("Invalid choice");
         }
 
         if (hasKey && celldoor && hasUniform)
         {
-            System.Console.WriteLine("Well done ! You ecaped by unlocking the cell door and hide yourself as a guard");
+            Console.WriteLine("Well done ! You ecaped by unlocking the cell door and hide yourself as a guard");
         }
         else if (hasScrewdriver && airvent)
         {
-            System.Console.WriteLine(" Congratulations! You successfully excaped through the air vent! ");
+            Console.WriteLine(" Congratulations! You successfully excaped through the air vent! ");
         }
         else if (hasKey && servicehatch && hasScrewdriver)
         {
-            System.Console.WriteLine(" After some trouble you managed to open the service hatch and slite down to freedom.");
+            Console.WriteLine(" After some trouble you managed to open the service hatch and slite down to freedom.");
         }
         else
         {
-            System.Console.WriteLine(" You are missing items, try again");
+            Console.WriteLine(" You are missing items, try again");
         }
 
+    
 
 
 
